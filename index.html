@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Methods and Loops</title>
+</head>
+<body>
+
+    <h1>Methods and Loops in JavaScript</h1>
+
+    <h2>Numbers from 1 to 10</h2>
+    <p id="numbers"></p>
+
+    <h2>Random Number</h2>
+    <p id="random"></p>
+
+    <h2>Day of the Week</h2>
+    <p id="day"></p>
+
+    <script>
+        // Method 1: Display numbers using a loop
+        function showNumbers() {
+            let result = "";
+
+            for (let i = 1; i <= 10; i++) {
+                result += i + " ";
+            }
+
+            document.getElementById("numbers").innerHTML = result;
+        }
+
+        // Method 2: Generate a random number
+        function randomNumber() {
+            let num = Math.floor(Math.random() * 10) + 1;
+            document.getElementById("random").innerHTML = num;
+        }
+
+        // Switch statement to display the day
+        function showDay() {
+            let dayNumber = new Date().getDay();
+            let dayName;
+
+            switch (dayNumber) {
+                case 0: dayName = "Sunday"; break;
+                case 1: dayName = "Monday"; break;
+                case 2: dayName = "Tuesday"; break;
+                case 3: dayName = "Wednesday"; break;
+                case 4: dayName = "Thursday"; break;
+                case 5: dayName = "Friday"; break;
+                case 6: dayName = "Saturday"; break;
+            }
+
+            document.getElementById("day").innerHTML = dayName;
+        }
+
+        // Calling the methods
+        showNumbers();
+        randomNumber();
+        showDay();
+    </script>
+
+</body>
+</html>
